@@ -82,7 +82,7 @@ You can connect to the plugin to get a stored value in its native type as long a
 
 From the menu you can select the option to "List All Saved Variable Names" to see what the plugin is storing.		
 
-### Custom AppleScript
+## Custom AppleScript
 
 If you want to run on-the-fly AppleScripts like you can in Indigo then this action allows you to do that.  Simply add your script to the text box, either hand typed (using Control-Enter for new lines) or you can paste your script directly into the field.
 
