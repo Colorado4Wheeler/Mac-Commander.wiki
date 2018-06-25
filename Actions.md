@@ -5,7 +5,7 @@ Quick Links:
 * [Command Action](#command)
 * [Notification Action](#notification)
 * [Run Native AppleScript](#running-remote-applescripts)
-
+* [Run Custom AppleScript](#custom-applescript)
 
 ***
 
@@ -81,3 +81,19 @@ You can connect to the plugin to get a stored value in its native type as long a
 ### Retrieving a List of Stored Variables
 
 From the menu you can select the option to "List All Saved Variable Names" to see what the plugin is storing.		
+
+### Custom AppleScript
+
+If you want to run on-the-fly AppleScripts like you can in Indigo then this action allows you to do that.  Simply add your script to the text box, either hand typed (using Control-Enter for new lines) or you can paste your script directly into the field.
+
+For example, if you wanted to run the following script:
+
+	tell application "Safari"
+		tell window 1
+			set current tab to (make new tab with properties {URL:"http://www.indigodomo.com"})
+		end tell
+	end tell
+
+You could paste that into the script field and Safari would be opened on the Indigo computer and navigate to Indigo's home page.
+
+![](https://github.com/Colorado4Wheeler/WikiDocs/blob/master/Mac-Commander/action_custom_applescript.png)
