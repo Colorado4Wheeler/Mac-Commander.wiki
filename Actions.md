@@ -1,5 +1,15 @@
 ![](https://github.com/Colorado4Wheeler/WikiDocs/blob/master/Mac-Commander/Logo.png)
 
+Quick Links:
+
+* [Command Action](#command)
+* [Notification Action](#notification)
+* [Run Native AppleScript](#running-remote-applescripts)
+
+
+***
+
+
 # Command Action
 
 If you don't want to create virtual devices for your Mac Commands you can instead use actions.  They perform the same as a device does but do not poll or set on/off states.
