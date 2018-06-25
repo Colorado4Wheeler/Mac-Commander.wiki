@@ -36,6 +36,8 @@ You can perform any of the following actions for when you request this device be
 * **Start Screensaver**: This will start the screensaver on the remote computer
 * **iTunes**: This allows you to control iTunes remotely using any of the commands listed in the `iTunes Action` field
 
+***
+
 ## Notification
 
 Notifications will send a macOS notification pop up to the destination computer.  You can do this via the Command action or you can use the action whose only purpose is to send notifications, the result is the same.
@@ -45,6 +47,9 @@ Notifications will send a macOS notification pop up to the destination computer.
 And the destination will see:
 
 ![](https://github.com/Colorado4Wheeler/WikiDocs/blob/master/Mac-Commander/device_notification_message.png)
+
+***
+
 
 ## Running Remote AppleScripts
 
@@ -81,6 +86,9 @@ You can connect to the plugin to get a stored value in its native type as long a
 ### Retrieving a List of Stored Variables
 
 From the menu you can select the option to "List All Saved Variable Names" to see what the plugin is storing.		
+
+***
+
 
 ## Custom AppleScript
 
