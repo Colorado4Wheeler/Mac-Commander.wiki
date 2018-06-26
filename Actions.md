@@ -23,6 +23,7 @@ The device itself has helpful instructions on how to use it:
 Essentially the components of creating a new command are:
 
 * **Run actions on Indigo server**: Your command can be run on the Indigo server, which is considered local, or it can run on any Mac that has `Remote Login` and `Remote Apple Events` enabled in its sharing preferences
+* **Credentials**: Allows you to enter a manual login for this command or select any of your Saved Connections
 * **Remote Mac IP Address | User Name | Password**: If you do not check the box to run on the Indigo server then you will need to provide the IP address of the remote machine as well as an **administrative** user account and password
 * **Action**: The action you want to perform when you run this action (see below)
 
