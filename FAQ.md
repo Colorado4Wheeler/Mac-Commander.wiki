@@ -19,7 +19,7 @@ An easy way to do this would be to open terminal on the Indigo computer and type
 vi ~/.ssh/known_hosts
 ```
 
-Arrow down to the IP address
+Arrow down to the IP address and then type:
 
 ```
 :d
