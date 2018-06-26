@@ -22,8 +22,8 @@ vi ~/.ssh/known_hosts
 Arrow down to the IP address and then type:
 
 ```
-:d
-:wq
+:d [enter]
+:wq [enter]
 ```
 
 To delete the line and then save and exit vi.
