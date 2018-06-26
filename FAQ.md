@@ -13,4 +13,17 @@ To fix the problem you need to edit your `~/.ssh/known_hosts` file and remove th
 10.1.200.2 ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBIl9FDc9xuQKjVorFUx9yfwewoYpCzxzBg/JNiQz21S7LvDHShrjF5hKuGJXPQ9FjRpWK67BJHw48+/WAp2nIyI=
 ```
 
-An easy way to do this would be to open terminal on the Indigo computer and type `vi ~/.ssh/known_hosts`, then arrow down to the IP address that needs to be remove and type `:d` to remove it and `:wq` to save the file and exit vi.
+An easy way to do this would be to open terminal on the Indigo computer and type:
+
+```
+vi ~/.ssh/known_hosts
+```
+
+Arrow down to the IP address
+
+```
+:d
+:wq
+```
+
+To delete the line and then save and exit vi.
