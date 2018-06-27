@@ -77,5 +77,4 @@ When you run this menu option it will make a copy of your database and parse it 
 	Trigger: Bedroom (Armoir) sync to KPL's
 	Trigger: Away Button Turned On
 	Trigger: Back Drapes sync to KPL's
-	Trigger: Bedroom Motion - Napping - Kat Gone
 	Trigger: Side Drape State sync to KPL's
